@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>外贸函电专项练习</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: "Microsoft YaHei", sans-serif; padding: 20px; max-width: 800px; margin: 0 auto; }
+        h1 { text-align: center; margin-bottom: 30px; color: #2c3e50; }
+        .question { margin: 20px 0; padding: 15px; border: 1px solid #eee; border-radius: 8px; }
+        .options { margin-top: 10px; }
+        .option { margin: 8px 0; cursor: pointer; padding: 5px; border-radius: 4px; }
+        .option:hover { background: #f5f5f5; }
+        .option.selected { background: #e3f2fd; border: 1px solid #90caf9; }
+        button { display: block; width: 100%; padding: 12px; background: #2196f3; color: white; border: none; border-radius: 8px; font-size: 16px; cursor: pointer; margin: 30px 0; }
+        button:hover { background: #1976d2; }
+        .answer-area { margin-top: 40px; padding: 20px; border-top: 2px solid #eee; }
+        .score { text-align: center; font-size: 24px; color: #e53935; margin: 20px 0; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: center; }
+        th { background: #f8f9fa; }
+    </style>
+</head>
+<body>
+    <h1>外贸函电专项练习（包装/还盘/运输/索赔理赔）</h1>
+
+    <!-- 题目区域 -->
+    <div class="question-list">
+        <div class="question" data-id="1">
+            <h3>1. We have ______ your letter of May 5th.（  ）</h3>
+            <div class="options">
+                <div class="option" data-answer="A">A. received</div>
+                <div class="option" data-answer="B">B. accept</div>
+                <div class="option" data-answer="C">C. got</div>
+                <div class="option" data-answer="D">D. take</div>
+            </div>
+        </div>
+
+        <div class="question" data-id="2">
+            <h3>2. Please ______ us of your decision as soon as possible.（  ）</h3>
+            <div class="options">
+                <div class="option" data-answer="A">A. tell</div>
+                <div class="option" data-answer="B">B. inform</div>
+                <div class="option" data-answer="C">C. say</div>
+                <div class="option" data-answer="D">D. speak</div>
+            </div>
+        </div>
+
+        <div class="question" data-id="3">
+            <h3>3. We are looking forward ______ your early reply.（  ）</h3>
+            <div class="options">
+                <div class="option" data-answer="A">A. to</div>
+                <div class="option" data-answer="B">B. for</div>
+                <div class="option" data-answer="C">C. at</div>
+                <div class="option" data-answer="D">D. on</div>
+            </div>
+        </div>
+
+        <div class="question" data-id="4">
+            <h3>4. The goods were damaged during transportation, so we claim for ______.（  ）</h3>
+            <div class="options">
+                <div class="option" data-answer="A">A. harm</div>
+                <div class="option" data-answer="B">B. damage</div>
+                <div class="option" data-answer="C">C. hurt</div>
+                <div class="option" data-answer="D">D. injury</div>
+            </div>
+        </div>
+
+        <div class="question" data-id="5">
+            <h3>5. We must take measures to ______ similar problems in the future.（  ）</h3>
+            <div class="options">
+                <div class="option" data-answer="A">A. avoid</div>
+                <div class="option" data-answer="B">B. prevent</div>
+                <div class="option" data-answer="C">C. stop</div>
+                <div class="option" data-answer="D">D. keep</div>
+            </div>
+        </div>
+
+        <div class="question" data-id="6">
+            <h3>6. There ______ no mistake in the contract if we check it carefully.（  ）</h3>
+            <div class="options">
+                <div class="option" data-answer="A">A. be</div>
+                <div class="option" data-answer="B">B. is</div>
+                <div class="option" data-answer="C">C. are</div>
+                <div class="option" data-answer="D">D. was</div>
+            </div>
+        </div>
+
+        <div class="question" data-id="7">
+            <h3>7. ______ carton is marked with the product code.（  ）</h3>
+            <div class="options">
+                <div class="option" data-answer="A">A. Every</div>
+                <div class="option" data-answer="B">B. Each</div>
+                <div class="option" data-answer="C">C. All</div>
+                <div class="option" data-answer="D">D. Both</div>
+            </div>
+        </div>
+
+        <div class="question" data-id="8">
+            <h3>8. The terms of payment have been ______ through friendly negotiation.（  ）</h3>
+            <div class="options">
+                <div class="option" data-answer="A">A. met</div>
+                <div class="option" data-answer="B">B. agreed</div>
+                <div class="option" data-answer="C">C. reached</div>
+                <div class="option" data-answer="D">D. done</div>
+            </div>
+        </div>
+
+        <div class="question" data-id="9">
+            <h3>9. They ______ a high reputation in the international market.（  ）</h3>
+            <div class="options">
+                <div class="option" data-answer="A">A. enjoy</div>
+                <div class="option" data-answer="B">B. have</div>
+                <div class="option" data-answer="C">C. get</div>
+                <div class="option" data-answer="D">D. win</div>
+            </div>
+        </div>
+
+        <div class="question" data-id="10">
+            <h3>10. We are ______ that our products will meet your requirements.（  ）</h3>
+            <div class="options">
+                <div class="option" data-answer="A">A. confident</div>
+                <div class="option" data-answer="B">B. sure</div>
+                <div class="option" data-answer="C">C. certain</div>
+                <div class="option" data-answer="D">D. convinced</div>
+            </div>
+        </div>
+
+        <div class="question" data-id="11">
+            <h3>11. The customer sent a ______ about the delayed delivery.（  ）</h3>
+            <div class="options">
+                <div class="option" data-answer="A">A. complaint</div>
+                <div class="option" data-answer="B">B. claim</div>
+                <div class="option" data-answer="C">C. feedback</div>
+                <div class="option" data-answer="D">D. suggestion</div>
+            </div>
+        </div>
+
+        <div class="question" data-id="12">
+            <h3>12. This change will not ______ the final price of the goods.（  ）</h3>
+            <div class="options">
+                <div class="option" data-answer="A">A. affect</div>
+                <div class="option" data-answer="B">B. effect</div>
+                <div class="option" data-answer="C">C. influence</div>
+                <div class="option" data-answer="D">D. impact</div>
+            </div>
+        </div>
+
+        <div class="question" data-id="13">
+            <h3>13. We will ______ the shipment according to your request.（  ）</h3>
+            <div class="options">
+                <div class="option" data-answer="A">A. arrange</div>
+                <div class="option" data-answer="B">B. organize</div>
+                <div class="option" data-answer="C">C. plan</div>
+                <div class="option" data-answer="D">D. make</div>
+            </div>
+        </div>
+
+        <div class="question" data-id="14">
+            <h3>14. After negotiation, we reached an ______ on the compensation.（  ）</h3>
+            <div class="options">
+                <div class="option" data-answer="A">A. adjustment</div>
+                <div class="option" data-answer="B">B. agreement</div>
+                <div class="option" data-answer="C">C. arrangement</div>
+                <div class="option" data-answer="D">D. admission</div>
+            </div>
+        </div>
+
+        <div class="question" data-id="15">
+            <h3>15. Please ______ us that the goods will be delivered on time.（  ）</h3>
+            <div class="options">
+                <div class="option" data-answer="A">A. assure</div>
+                <div class="option" data-answer="B">B. ensure</div>
+                <div class="option" data-answer="C">C. guarantee</div>
+                <div class="option" data-answer="D">D. promise</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 提交按钮 -->
+    <button id="submit-btn">提交答案，查看得分</button>
+
+    <!-- 答案与得分区域 -->
+    <div class="answer-area" style="display: none;">
+        <h2>答题结果</h2>
+        <div class="score" id="score"></div>
+        <table>
+            <thead>
+                <tr>
+                    <<th>题号</</th>
+                    <<th>你的答案</</th>
+                    <<th>正确答案</</th>
+                    <<th>结果</</th>
+                </tr>
+            </thead>
+            <tbody id="result-table">
+            </tbody>
+        </table>
+
+        <div style="margin-top: 30px;">
+            <h3>重点提示</h3>
+            <p>1. 本题围绕外贸函电核心章节（包装、还盘、运输、索赔理赔）设计，重点考查专业词汇固定搭配；</p>
+            <p>2. 错题建议结合教材对应章节强化记忆，反复练习核心词汇（如receive/inform/avoid/confident等）。</p>
+        </div>
+    </div>
+
+    <script>
+        // 正确答案库
+        const correctAnswers = {
+            1: "A", 2: "B", 3: "A", 4: "B", 5: "A",
+            6: "A", 7: "B", 8: "A", 9: "A", 10: "A",
+            11: "A", 12: "A", 13: "A", 14: "A", 15: "A"
+        };
+
+        // 选项选择逻辑
+        document.querySelectorAll('.option').forEach(option => {
+            option.addEventListener('click', function() {
+                // 取消同题其他选项选中状态
+                const parentOptions = this.parentElement;
+                parentOptions.querySelectorAll('.option').forEach(opt => opt.classList.remove('selected'));
+                // 选中当前选项
+                this.classList.add('selected');
+            });
+        });
+
+        // 提交答案逻辑
+        document.getElementById('submit-btn').addEventListener('click', function() {
+            let score = 0;
+            const resultTable = document.getElementById('result-table');
+            resultTable.innerHTML = '';
+
+            // 遍历所有题目，核对答案
+            document.querySelectorAll('.question').forEach(question => {
+                const questionId = question.dataset.id;
+                const selectedOption = question.querySelector('.option.selected');
+                const userAnswer = selectedOption ? selectedOption.dataset.answer : '未作答';
+                const correctAnswer = correctAnswers[questionId];
+                const isCorrect = userAnswer === correctAnswer;
+
+                if (isCorrect) score += 6.67; // 15题总分100，每题约6.67分
+
+                // 插入结果行
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td>${questionId}</td>
+                    <td>${userAnswer}</td>
+                    <td>${correctAnswer}</td>
+                    <td style="color: ${isCorrect ? 'green' : 'red'}">${isCorrect ? '正确' : '错误'}</td>
+                `;
+                resultTable.appendChild(row);
+            });
+
+            // 显示得分和结果区域
+            document.querySelector('.score').textContent = `你的得分：${score.toFixed(2)} 分（满分100分）`;
+            document.querySelector('.answer-area').style.display = 'block';
+        });
+    </script>
+</body>
+</html>
